@@ -18,6 +18,8 @@ Very little touches the LinkedIn account itself. The safe zone is **around** Lin
 - **Job-search admin (off-platform):** tracking applications, interview prep reminders, saving JDs you find manually.
 - **Sales Navigator (used manually):** saved searches and lead lists are LinkedIn's own features — building lists is fine; acting on them must be human-paced and in-product.
 
+> Related: For the paid ads strategy behind these rules, see the ads skills in [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers).
+
 ## 2. What Must Stay Manual
 
 - **Every connection request** — written and sent by you, with a personalised note where you send one.
@@ -100,7 +102,7 @@ Very little touches the LinkedIn account itself. The safe zone is **around** Lin
 
 **Job-search expertise post**
 ```
-[Hook] 7+ years in Meta + Google Ads taught me one thing most job posts don't mention:
+[Hook] Working in Meta + Google Ads since 2018 taught me one thing most job posts don't mention:
 
 [Insight in 3–4 short lines]
 
