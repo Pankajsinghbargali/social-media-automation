@@ -76,6 +76,10 @@ Built by **Pankaj Singh** — performance & growth marketer since 2018 (Meta Ads
 
 > These five repositories are one family — [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers) for skills, [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) for real estate, this repo for social media, [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) for automation, and [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) for AI in marketing.
 
+<p align="center">
+  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/giphy.gif" width="220" alt="Celebration — huge shoutout to my brothers"/>
+</p>
+
 > 🙌 Huge Shoutout to My Brothers — [Bharat Singh](https://github.com/imbharat420) & [Techh Jork](https://github.com/techhjork) — the tech brains behind the scenes who patiently explain every tech bit to me and helped make all of this happen. Go follow them! ⭐
 
 ---
