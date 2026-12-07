@@ -73,11 +73,12 @@ Built by **Pankaj Singh** — performance & growth marketer since 2018 (Meta Ads
 - [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) — complete real estate automation system for India: WhatsApp flows, call flows, RERA listing verification, n8n workflows.
 - [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) — the complete automation knowledge hub for marketers: ad publishing, dashboards, AI agents, voice agents.
 - [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) — AI in marketing — AI tools, agents and AI-first workflows for marketers.
+- [marketing-ecosystem](https://github.com/Pankajsinghbargali/marketing-ecosystem) — the hub that routes every marketing task to the right repo, skill and tool in this family.
 
-> These five repositories are one family — [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers) for skills, [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) for real estate, this repo for social media, [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) for automation, and [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) for AI in marketing.
+> These six repositories are one family — [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers) for skills, [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) for real estate, this repo for social media, [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) for automation, [ai-in-marketing](https://github.com/Pankajsinghbargali/ai-in-marketing) for AI in marketing, and [marketing-ecosystem](https://github.com/Pankajsinghbargali/marketing-ecosystem) as the hub that routes every task to the right repo.
 
 <p align="center">
-  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/giphy.gif" width="220" alt="Celebration — huge shoutout to my brothers"/>
+  <img src="https://media.giphy.com/media/1xVhhfrZNVv2AEaYF6/200w.gif" width="220" alt="Celebration — huge shoutout to my brothers"/>
 </p>
 
 > 🙌 Huge Shoutout to My Brothers — [Bharat Singh](https://github.com/imbharat420) & [Techh Jork](https://github.com/techhjork) — the tech brains behind the scenes who patiently explain every tech bit to me and helped make all of this happen. Go follow them! ⭐
