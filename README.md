@@ -1,5 +1,7 @@
 # 🚀 Social Media Automation
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![n8n Workflows](https://img.shields.io/badge/n8n_Workflows-5-orange)
+
 ### Automate the boring parts of social media. Keep the human parts human. ✨
 
 Posting, scheduling, replying, reporting — social media eats hours every week. This repo is a complete, practical system to give those hours back: **what to automate, what to never automate, which tools are actually worth paying for, and ready-to-import workflows that do the work.**
