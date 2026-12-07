@@ -16,6 +16,8 @@ Through **Meta Business Suite / official Graph & Messenger APIs** and Meta-appro
 - **Messenger flows via approved platforms:** keyword replies, brochure/price-list delivery, lead-qualification questions, human handoff — for users who message the Page first.
 - **Comment moderation:** keyword filters, auto-hide likely spam, profanity filter, prioritising unanswered comments.
 - **Ads automation (the big one for a performance marketer):** Ads Manager automated rules (pause on CPA threshold, scale budget on ROAS, schedule-based on/off), Advantage+ features, scheduled reporting.
+
+> Related: For the paid ads strategy behind these rules, see the ads skills in [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers). For RERA-checked listings and the full real-estate lead follow-up system, see [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation).
 - **Cross-posting** Page content to a linked Instagram professional account via Business Suite.
 - **Lead Ads follow-up:** webhook/CRM sync of Lead Ads submissions, instant WhatsApp/email follow-up triggered by a genuine form submission.
 - **Reporting:** scheduled Insights exports and dashboard pulls via official API tools.

@@ -10,6 +10,8 @@ accounts inside n8n after import (see each workflow below). Anything that
 says `REPLACE_WITH_...` in a node is a value you fill in yourself — your
 Page ID, Instagram user ID, channel ID, sheet link, or your own email.
 
+> Related: For broader n8n and marketing automation beyond social media, see [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers).
+
 ## Files
 
 | File | Workflow |

@@ -17,6 +17,8 @@ Only through **Meta's official API** — meaning tools that connect via Meta log
 - **Story-reply handling:** auto-acknowledgement + routing to a human.
 - **Comment moderation:** hide/delete comments matching spam keywords, auto-reply templates to common public comments.
 - **Ads-side automation:** Ads Manager automated rules (pause/scale by CPA/ROAS thresholds), Advantage campaign features — these are Meta's own tools.
+
+> Related: For the paid ads strategy behind these rules, see the ads skills in [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers). For the full real-estate lead system behind the comment-to-DM flows above, see [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation).
 - **Reporting pulls:** scheduled exports/dashboards from official-API analytics tools.
 - **Lead handoff:** API/webhook push of a qualified DM lead into your CRM/sheet, with an alert to WhatsApp.
 

@@ -87,6 +87,8 @@
 ### Shorts script structures (45–60 seconds)
 
 **Luxury real estate — price reality check**
+
+> Related: For the full real-estate system behind these property videos, see [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation).
 ```
 [0–3s hook] "₹[X] Cr mein Gurgaon mein kya milta hai? Brochure nahi, ground reality dikhata hoon."
 [3–40s] Walk + 3 facts: size, view/facing, one honest drawback.
@@ -102,6 +104,8 @@
 ```
 
 **B2B — one ad lesson**
+
+> Related: For deeper paid ads skills behind these lessons, see [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers).
 ```
 [Hook] "Ek setting jo [X]% budget waste karti hai — abhi check karo."
 [Body] Screen-record the setting, show the fix, show the result context.

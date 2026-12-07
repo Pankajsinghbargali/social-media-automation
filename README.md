@@ -67,6 +67,14 @@ Built by **Pankaj Singh** — performance & growth marketer since 2018 (Meta Ads
 
 ---
 
+## 🔗 Related Repositories
+
+- [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers) — 81 original marketing skills for AI agents: SEO, ads, CRO, copy, analytics, automation.
+- [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) — complete real estate automation system for India: WhatsApp flows, call flows, RERA listing verification, n8n workflows.
+- [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) — the complete automation knowledge hub for marketers: ad publishing, dashboards, AI agents, voice agents.
+
+> These four repositories are one family — [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers) for skills, [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation) for real estate, this repo for social media, and [automations-for-marketers](https://github.com/Pankajsinghbargali/automations-for-marketers) for automation.
+
 ## 🙌 Connect & support
 
 - ⭐ **Star this repo** if it helped you — and share it with a marketer who needs it

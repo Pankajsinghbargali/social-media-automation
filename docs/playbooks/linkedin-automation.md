@@ -93,6 +93,8 @@ Very little touches the LinkedIn account itself. The safe zone is **around** Lin
 
 [Lesson] In luxury real estate, the ad is 30% of the result. Speed of follow-up is the rest.
 
+> Related: For the complete real-estate follow-up system behind this example, see [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation).
+
 [Soft CTA] Hiring for growth/performance roles in NCR? I do this for a living — profile is open. DMs welcome.
 ```
 

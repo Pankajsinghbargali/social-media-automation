@@ -87,6 +87,8 @@ Through the **official X API** — i.e. scheduling/publishing tools you authoris
 ### Post / thread structures
 
 **Ad-lesson thread (B2B authority)**
+
+> Related: For deeper paid ads skills behind these threads, see [marketing-skills-for-marketers](https://github.com/Pankajsinghbargali/marketing-skills-for-marketers).
 ```
 Post 1 (hook): 7 saal Meta Ads chalane ke baad, ek galti jo main aaj bhi har dusre account mein dekhta hoon: [mistake]. Thread 🧵
 Post 2–4: The mistake, why it happens, the fix — one idea per post, with a number where you honestly have one.
@@ -94,6 +96,8 @@ Final post (CTA): Main Pankaj — performance marketer, NCR. Real estate / trave
 ```
 
 **Real-estate market note (single post)**
+
+> Related: For the full real-estate system behind these market notes, see [real-estate-automation](https://github.com/Pankajsinghbargali/real-estate-automation).
 ```
 [Area], [City]: [one verified observation — new launch / price move / infrastructure update].
 Iska matlab buyers ke liye: [one line].
